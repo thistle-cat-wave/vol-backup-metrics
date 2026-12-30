@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.ruff_cache/
+*.local
+*.log
+dist/
